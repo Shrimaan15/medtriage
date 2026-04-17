@@ -1,0 +1,32 @@
+{
+  "protocols": [
+    {
+      "symptom_keywords": ["chest", "heart"],
+      "department": "Cardiology",
+      "min_esi": 2,
+      "esi_criteria": "High-risk chest pain, cardiac symptoms, or concern for ACS require ESI 2 and urgent Cardiology routing.",
+      "recommended_tests": ["Immediate ECG", "Troponin", "Vital signs", "Cardiac monitoring"]
+    },
+    {
+      "symptom_keywords": ["vision", "eye", "blurred"],
+      "department": "Ophthalmology",
+      "min_esi": 3,
+      "esi_criteria": "Acute vision change or ocular pain requires Ophthalmology assessment.",
+      "recommended_tests": ["Visual acuity", "Pupil exam", "Slit lamp assessment"]
+    },
+    {
+      "symptom_keywords": ["headache", "seizure", "weakness", "speech"],
+      "department": "Neurology",
+      "min_esi": 2,
+      "esi_criteria": "Neurologic red flags such as focal weakness, seizure, or sudden severe headache require urgent Neurology assessment.",
+      "recommended_tests": ["Neurological exam", "CT Brain", "Blood glucose", "Stroke protocol screening"]
+    },
+    {
+      "symptom_keywords": ["fever", "infection"],
+      "department": "Internal Medicine",
+      "min_esi": 3,
+      "esi_criteria": "Fever with systemic symptoms requires internal medicine review and infection workup.",
+      "recommended_tests": ["CBC", "Blood cultures", "Urinalysis"]
+    }
+  ]
+}
